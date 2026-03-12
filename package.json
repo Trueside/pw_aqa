@@ -1,0 +1,46 @@
+{
+  "name": "pw_aqa",
+  "version": "1.0.0",
+  "description": "npx playwright test --list",
+  "main": "index.js",
+  "scripts": {
+    "__PREPARING__": "",
+    "prepare": "",
+    "build": "",
+    "test": "playwright test",
+    "__RUNNING__": "",
+    "pw:test": "npx playwright test",
+    "pw:test:dev": "cross-env TEST_ENV=dev playwright test",
+    "pw:test:prod": "cross-env TEST_ENV=prod playwright test",
+    "pw:test_headed": "playwright test --headed",
+    "pw:test_chrom": "playwright test --project=chromium",
+    "pw:test:ui": "playwright test --ui",
+    "__UPDATING__": "",
+    "pw:version": "playwright --version",
+    "pw:update": "install -D @playwright/test@latest && npx playwright install --with-deps",
+    "REPORTING": "",
+    "pw:report": "playwright show-report"
+  },
+  "gypfile": false,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "os": [
+    "win32",
+    "linux"
+  ],
+  "type": "module",
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "cross-env": "^10.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}
